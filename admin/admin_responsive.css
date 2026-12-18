@@ -1,0 +1,24 @@
+/* Admin responsive layout; desktop remains unchanged. */
+@media (max-width: 900px) {
+  body { max-width:100%; overflow-x:hidden; }
+  main, .dashboard, .booking-section, .admin-section, .users-section, .admin-reviews { max-width:100%; }
+  .dashboard { padding:28px 4%; }
+  .dashboard-cards, .admin-card-container, .stats-container, .admin-stats { display:flex; flex-wrap:wrap; gap:16px; }
+  .dashboard-cards > *, .admin-card-container > *, .stats-container > *, .admin-stats > * { flex:1 1 220px; min-width:0; }
+  .table-container, .booking-table-container, .review-table-container, .users-table-container { width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+  .table-container table, .booking-table, .review-table, .users-table { min-width:680px; }
+}
+@media (max-width: 600px) {
+  header { padding:18px 16px; text-align:center; }
+  header h2 { font-size:22px; }
+  .dashboard { padding:22px 14px; }
+  .dashboard h1 { font-size:24px; margin-bottom:20px; }
+  .dashboard-cards, .admin-card-container, .stats-container, .admin-stats { display:grid; grid-template-columns:1fr; gap:14px; }
+  .dashboard-cards > *, .admin-card-container > *, .stats-container > *, .admin-stats > * { width:100%; min-width:0; }
+  .card, .admin-card, .stat-card { width:100%; padding:20px; }
+  .booking-search { display:grid; grid-template-columns:1fr; gap:10px; }
+  .booking-search input, .booking-search select, .booking-search button { width:100%; min-width:0; }
+  .food-order-card { width:100%; padding:16px; }
+  input, select, textarea, button { max-width:100%; }
+  .admin-options { display:flex; flex-wrap:wrap; gap:8px; }
+}
